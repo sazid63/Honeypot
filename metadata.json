@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel-HP Honeypot SOC & Terminal Dashboard",
+  "description": "Advanced Rust Honeypot Security Auditor, Multi-Protocol Traffic Capture, and Colorful Resizable Terminal Dashboard with Live Visual Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

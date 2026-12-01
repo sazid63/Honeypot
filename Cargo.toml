@@ -1,0 +1,34 @@
+[package]
+name = "sentinel-hp"
+version = "0.1.0"
+edition = "2021"
+description = "Low-interaction internet honeypot sensor + local dashboard. Observes only; never executes, never dials out."
+license = "MIT"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "signal", "macros"] }
+russh = { version = "0.65", default-features = false, features = ["ring", "rsa", "flate2"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock", "alloc"] }
+rand = "0.10"
+env_logger = "0.11"
+clap = { version = "4", features = ["derive"] }
+walkdir = "2"
+bytes = "1"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true
+panic = "abort"
+codegen-units = 16
+
+[lib]
+name = "sentinel"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sentinel-hp"
+path = "src/main.rs"

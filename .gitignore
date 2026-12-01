@@ -1,0 +1,18 @@
+# Build artefacts
+/target
+build.log
+
+# Runtime data — never commit attack logs
+/data/
+*.jsonl
+*.csv
+
+# Local overrides
+sentinel.toml
+*.local.toml
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

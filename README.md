@@ -68,3 +68,7 @@ Acceptance criteria: [`CHECKLIST.md`](CHECKLIST.md)
 
 Provided as-is for research and personal defence. You are responsible for your ISP's terms
 of service and the laws of your jurisdiction. Do not use the collected data to attack anyone.
+
+## Related defensive lab
+
+For a different view of security events, [HomeSIEM's synthetic dashboard preview](https://github.com/sazid63/HomeSIEM/blob/e05ea1d134c5f285d9dfb8b814e7b174113b7ae8/docs/homesiem-demo.png) shows a triage screen without exposing a real home network. It is a separate project, not an integration with this sensor.
